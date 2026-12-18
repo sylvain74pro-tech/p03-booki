@@ -17,3 +17,20 @@ Redimensionnez la fenêtre du navigateur pour observer les changements de dispos
 - Sur téléphone, sous 768 px, les hébergements populaires apparaissent en premier.
 - Sur tablette, de 768 à 1 024 px, les hébergements populaires sont placés sous les autres hébergements.
 - Sur ordinateur, au-delà de 1 024 px, les deux sections sont côte à côte. La largeur du contenu est limitée à 1 440 px.
+
+Projet 8
+Terminal 1 — Backend 
+
+cd backend
+node server.js
+
+Terminal 2 — Frontend  
+
+cd frontend
+npm.cmd start
+
+Terminal 3 — Tests unitaires (facultatif) 
+
+cd frontend
+npm run test
+npm run coverage
